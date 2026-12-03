@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <application
+        android:allowBackup="true"
+        android:label="@string/app_name"
+        android:theme="@android:style/Theme.Material.Light.DarkActionBar">
+
+        <!-- (i) Login screen: first screen when the app opens -->
+        <activity
+            android:name=".LoginActivity"
+            android:exported="true"
+            android:label="@string/app_name">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- (ii) Job application form -->
+        <activity android:name=".FormActivity" android:label="@string/app_name" />
+
+        <!-- (iii) Display submitted information -->
+        <activity android:name=".DisplayActivity" android:label="@string/app_name" />
+
+        <!-- (iv) Questionnaire screen -->
+        <activity android:name=".QuestionnaireActivity" android:label="@string/questionnaire_title" />
+    </application>
+</manifest>

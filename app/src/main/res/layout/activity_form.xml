@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Job Application Form"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="12dp" />
+
+        <TableLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:stretchColumns="1">
+
+            <TableRow>
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_gravity="center_vertical" android:text="Name" android:paddingRight="12dp" />
+                <EditText android:layout_width="0dp" android:layout_height="wrap_content" android:id="@+id/etName" android:hint="Full name" android:inputType="textPersonName" />
+            </TableRow>
+
+            <TableRow>
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_gravity="center_vertical" android:text="Phone" android:paddingRight="12dp" />
+                <EditText android:layout_width="0dp" android:layout_height="wrap_content" android:id="@+id/etPhone" android:hint="07XXXXXXXX" android:inputType="phone" />
+            </TableRow>
+
+            <TableRow>
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_gravity="center_vertical" android:text="Address" android:paddingRight="12dp" />
+                <EditText android:layout_width="0dp" android:layout_height="wrap_content" android:id="@+id/etAddress" android:hint="e.g. 2910-0200 Nairobi" android:inputType="textPostalAddress" />
+            </TableRow>
+
+            <TableRow>
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_gravity="center_vertical" android:text="Education" android:paddingRight="12dp" />
+                <EditText android:layout_width="0dp" android:layout_height="wrap_content" android:id="@+id/etEducation" android:hint="e.g. BSc IT" android:inputType="text" />
+            </TableRow>
+        </TableLayout>
+
+        <Button
+            android:id="@+id/btnSubmit"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginTop="16dp"
+            android:text="Submit" />
+
+        <Button
+            android:id="@+id/btnQuit"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_horizontal"
+            android:text="Quit" />
+    </LinearLayout>
+</ScrollView>
